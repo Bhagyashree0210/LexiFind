@@ -335,7 +335,26 @@ The application was manually tested using sample documents for:
 
 ## 📸 Application Screenshots
 
-Application screenshots will be added here.
+### 1. Dashboard
+A centralized LegalTech workspace displaying document analytics, PDF ingestion, and research tools.
+
+![LexiFind Dashboard](dashboard.png)
+
+### 2. Document Explorer
+A permanent document library with metadata, filename filtering, and document exploration.
+
+![Document Explorer](document_explorer.png)
+
+### 3. Smart Document Search
+Elasticsearch-powered information retrieval with relevance scoring, fuzzy matching, and search performance metrics.
+
+![Smart Document Search](smart_search.png)
+
+### 4. AI Legal Assistant
+RAG-powered question answering using Llama 3.2, with supporting document references and response time tracking.
+
+![AI Legal Assistant](ai_assistant.png)
+
 
 ---
 
